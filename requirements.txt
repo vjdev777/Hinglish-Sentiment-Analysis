@@ -1,0 +1,15 @@
+accelerate
+datasets
+evaluate
+jupyter
+matplotlib
+notebook
+numpy
+pandas
+protobuf
+scikit-learn
+scipy
+sentencepiece
+torch
+tqdm
+transformers
